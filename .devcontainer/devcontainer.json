@@ -60,7 +60,7 @@
     // There is a package.json here (semantic-release and its plugins, for the
     // release tooling — not product code), so the default project-dependency
     // install is left on: it runs `pnpm install` on first create.
-    "ghcr.io/centralnicgroup-opensource/rtldev-middleware-devcontainer-features/devbase:2": {}
+    "ghcr.io/centralnicgroup-opensource/rtldev-middleware-devcontainer-features/devbase:3": {}
   },
 
   "customizations": {

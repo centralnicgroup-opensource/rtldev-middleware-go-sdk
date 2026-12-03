@@ -60,7 +60,7 @@ the devcontainer does not install it.
 - **Supply chain:** `minimumReleaseAge: 1440` in `pnpm-workspace.yaml` is enforced
   workspace-wide — wait out a red build rather than lowering it.
 - **Devcontainer:** the frame is in `.devcontainer/`; the shared behaviour comes from the
-  `devbase` devcontainer Feature (`devbase:2`) and Go from the `go` Feature. Never fork
+  `devbase` devcontainer Feature (`devbase:3`) and Go from the `go` Feature. Never fork
   devbase's scripts here — repository-specific setup goes in `.devcontainer/post-create.sh`.
 - **Runtime version policy:** Go from the `go` directive in `go.mod`; Node `engines` and
   `devEngines.packageManager` (pnpm `^11.0.0`) in `package.json` cover the release tooling.
