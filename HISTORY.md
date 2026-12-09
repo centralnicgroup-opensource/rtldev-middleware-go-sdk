@@ -1,3 +1,10 @@
+## [5.0.28](https://github.com/centralnicgroup-opensource/rtldev-middleware-go-sdk/compare/v5.0.27...v5.0.28) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** bump handlebars from 4.7.9 to 4.7.10 ([c98c7a3](https://github.com/centralnicgroup-opensource/rtldev-middleware-go-sdk/commit/c98c7a3a0480c018c58b0b38e611184ce498be1b))
+
 ## [5.0.27](https://github.com/centralnicgroup-opensource/rtldev-middleware-go-sdk/compare/v5.0.26...v5.0.27) (2026-11-23)
 
 
