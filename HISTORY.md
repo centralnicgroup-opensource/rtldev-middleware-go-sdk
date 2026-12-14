@@ -1,3 +1,10 @@
+## [5.0.30](https://github.com/centralnicgroup-opensource/rtldev-middleware-go-sdk/compare/v5.0.29...v5.0.30) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** bump golang.org/x/net from 0.63.0 to 0.65.0 ([d72f150](https://github.com/centralnicgroup-opensource/rtldev-middleware-go-sdk/commit/d72f150c01981668d2339af0c6dc19ec5ed731e1))
+
 ## [5.0.29](https://github.com/centralnicgroup-opensource/rtldev-middleware-go-sdk/compare/v5.0.28...v5.0.29) (2026-12-14)
 
 
